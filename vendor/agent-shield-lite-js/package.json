@@ -1,0 +1,19 @@
+{
+  "name": "agent-shield-lite-js",
+  "version": "0.1.0",
+  "description": "Vendored copy (MIT) of agent-shield-lite-js — eight deterministic rules that flag hidden prompt injection and secret-exfiltration lures before an AI agent reads them.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs",
+      "default": "./index.mjs"
+    },
+    "./package.json": "./package.json"
+  }
+}
